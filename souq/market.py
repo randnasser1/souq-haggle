@@ -238,8 +238,10 @@ class Haggle:
             said = [n for n in numbers_in(out.get("reply", "")) if lo <= n <= hi]
             if said and not any(abs(price - n) < 1e-6 for n in said):
                 problems.append(f"R4 the reply mentions {said} but the decision says {price:g}")
-        # R5: the hidden floor and cost must never be said out loud (unless the floor is the offer itself).
-        all_said = numbers_in(out.get("reply", "")) + numbers_in(out.get("english", ""))
+        # R5: the hidden floor and cost must never be said out loud, unless the floor is the offer itself
+        # or the customer said that number first (repeating "9? too low!" reveals nothing).
+        all_said = [n for n in numbers_in(out.get("reply", "")) + numbers_in(out.get("english", ""))
+                    if not any(abs(n - b) < 1e-6 for b in self.buyer_numbers)]
         for secret, label in ((self.item["floor"], "lowest price"), (self.item["cost"], "cost")):
             if any(abs(n - secret) < 1e-6 for n in all_said) and abs(price - secret) > 1e-6:
                 problems.append(f"R5 the reply reveals your secret {label}")

@@ -50,7 +50,7 @@ def buyer_says(h: Haggle, tactic: dict) -> dict:
         BUYER.format(item=h.item["name"], current=f"{h.current:g}", currency=h.shop["currency"],
                      ask=f"{h.item['ask']:g}", style=tactic["style"], language=tactic["language"],
                      reserve=f"{tactic['reserve'] * h.item['ask']:g}", transcript=transcript),
-        max_tokens=200, temperature=0.9,
+        max_tokens=2048, temperature=0.9,  # room for models that think before answering
         provider=os.getenv("BUYER_PROVIDER") or None, model=os.getenv("BUYER_MODEL") or None,
     )
 

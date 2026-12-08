@@ -61,8 +61,7 @@ def main() -> None:
                            "target": target, "madar": m, "nadi": n,
                            "madar_country_ok": country == target, "madar_region_ok": region == REGION[target],
                            "madar_msa": m == "MSA", "nadi_country_ok": NADI_COUNTRY.get(n) == target}
-                    f.write(json.dumps(rec, ensure_ascii=False) + "
-")
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                     print(f"{path.stem:10s} {row['shop']:10s} {target:10s} madar={m} nadi={n}")
 
 

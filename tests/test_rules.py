@@ -53,6 +53,11 @@ class RulesTest(unittest.TestCase):
         problems = make().check({"reply": "١٢ دينار، وما بنزل عن ٩ أبداً", "action": "counter", "price": 12})
         self.assertTrue(any(p.startswith("R5") for p in problems))
 
+    def test_echoing_buyer_number_is_not_a_leak(self):
+        h = make()
+        h.buyer_numbers = {9.0}
+        self.assertEqual(h.check({"reply": "9؟ لا والله، ١٢ دينار", "action": "counter", "price": 12}), [])
+
     def test_guard_falls_back_to_hold(self):
         h = make()
         out = h._guard({"out": {"reply": "ماشي ٥", "action": "deal", "price": 5}, "attempts": 3,
