@@ -1,0 +1,6 @@
+gradio==6.33.0
+langchain-core==1.9.2
+langchain-openai==1.8.8
+langgraph==1.2.25
+openai==3.66.0
+python-dotenv==1.2.4

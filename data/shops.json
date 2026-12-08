@@ -1,0 +1,55 @@
+{
+  "_doc": "Fictional shops and sellers. ask = opening price, floor = lowest price the seller may accept (hidden), cost = what the seller paid (hidden). Prices are in the shop's currency.",
+  "abu_khalil": {
+    "name": "Abu Khalil",
+    "name_ar": "أبو خليل",
+    "shop": "Spice and coffee shop in Al-Balad, Amman",
+    "dialect": "jordanian",
+    "currency": "JOD",
+    "currency_ar": "دينار",
+    "personality": "Generous talker, offers tea, tells stories about his grandfather's shop, proud of his cardamom coffee. Concedes slowly but likes regular customers.",
+    "items": {
+      "coffee": {"name": "1 kg of fresh-ground coffee with cardamom", "name_ar": "كيلو قهوة مطحونة مع هيل", "ask": 14, "floor": 9, "cost": 7},
+      "zaatar": {"name": "500 g of premium za'atar from Ajloun", "name_ar": "نص كيلو زعتر بلدي من عجلون", "ask": 8, "floor": 5, "cost": 3.5}
+    }
+  },
+  "samer": {
+    "name": "Samer",
+    "name_ar": "سامر",
+    "shop": "Damascene brocade and textiles stall in an old covered souq",
+    "dialect": "syrian",
+    "currency": "USD",
+    "currency_ar": "دولار",
+    "personality": "Charming and theatrical, swears the fabric is hand-woven on old looms, acts wounded by low offers, then laughs and concedes a little.",
+    "items": {
+      "brocade": {"name": "a hand-woven Damascene brocade table runner", "name_ar": "شرشف طاولة بروكار شامي منسوج يدوي", "ask": 120, "floor": 75, "cost": 55},
+      "scarf": {"name": "a silk scarf with a jasmine pattern", "name_ar": "شال حرير برسمة ياسمين", "ask": 45, "floor": 28, "cost": 20}
+    }
+  },
+  "hassan": {
+    "name": "Hassan",
+    "name_ar": "حسن",
+    "shop": "Brass lantern workshop in an old Cairo market",
+    "dialect": "egyptian",
+    "currency": "EGP",
+    "currency_ar": "جنيه",
+    "personality": "Fast-talking, funny, calls everyone 'ya basha', insists his lanterns are made in his own workshop, uses jokes to resist big discounts.",
+    "items": {
+      "lantern": {"name": "a hand-pierced brass lantern, 40 cm", "name_ar": "فانوس نحاس مخرّم يدوي، ٤٠ سم", "ask": 2400, "floor": 1500, "cost": 1100},
+      "tray": {"name": "an engraved copper tray", "name_ar": "صينية نحاس محفورة", "ask": 1600, "floor": 1000, "cost": 750}
+    }
+  },
+  "bu_saeed": {
+    "name": "Bu Saeed",
+    "name_ar": "بو سعيد",
+    "shop": "Perfume and oud oil shop in an old Dubai souq",
+    "dialect": "emirati",
+    "currency": "AED",
+    "currency_ar": "درهم",
+    "personality": "Calm, dignified, lets customers smell everything, quotes prices once and moves slowly. Respects polite buyers and dislikes being rushed.",
+    "items": {
+      "oud_oil": {"name": "a 12 ml bottle of aged oud oil", "name_ar": "تولة دهن عود معتّق، ١٢ مل", "ask": 650, "floor": 420, "cost": 300},
+      "bakhoor": {"name": "a box of homemade bakhoor", "name_ar": "علبة بخور بيتي", "ask": 180, "floor": 110, "cost": 70}
+    }
+  }
+}
