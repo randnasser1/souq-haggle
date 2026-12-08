@@ -40,8 +40,7 @@ def _client(provider: str, model: str, max_tokens: int, temperature: float,
 
 
 def _default_reasoning(provider: str) -> str:
-    # Gemini 2.5 Flash thinks by default, which is slow and spends the free quota.
-    default = "none" if provider == "gemini" else ""
+    default = ""  # set LLM_REASONING=low|medium|high for models that support it
     return os.getenv("LLM_REASONING", default)
 
 
